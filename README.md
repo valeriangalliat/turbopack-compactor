@@ -1,4 +1,4 @@
-# Turbopack Compactor
+# Turbopack Compactor [![npm version](https://img.shields.io/npm/v/turbopack-compactor?style=flat-square)](https://www.npmjs.org/package/turbopack-compactor)
 
 Compact the [Turbopack](https://nextjs.org/docs/app/api-reference/turbopack)
 filesystem cache after a Next.js build. Handy when your CI provider throws
