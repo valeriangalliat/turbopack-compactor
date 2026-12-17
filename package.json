@@ -1,0 +1,23 @@
+{
+  "name": "turbopack-compactor",
+  "version": "0.1.0",
+  "description": "Compact the Turbopack filesystem cache after a Next.js build.",
+  "license": "Unlicense",
+  "repository": "valeriangalliat/turbopack-compactor",
+  "type": "module",
+  "bin": "cli.js",
+  "files": [
+    "cli.js",
+    "target/release/turbopack-compactor"
+  ],
+  "scripts": {
+    "check": "biome check *.js",
+    "format": "biome format --write *.js",
+    "test": "node --test test.js",
+    "prepack": "cargo build --release --locked -Zgit=shallow-deps"
+  },
+  "packageManager": "pnpm@12.29.0",
+  "devDependencies": {
+    "@biomejs/biome": "2.6.3"
+  }
+}

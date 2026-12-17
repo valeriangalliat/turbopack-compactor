@@ -1,0 +1,15 @@
+name: Build
+
+on: workflow_dispatch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/setup@v3
+      - run: pnpm pack
+      - uses: actions/upload-artifact@v7
+        with:
+          name: turbopack-compactor-linux-x64
+          path: '*.tgz'
